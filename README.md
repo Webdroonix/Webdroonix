@@ -5,6 +5,7 @@
 <p align="center">
 <a href="https://webdroonix.github.io/ha-niezbednik/"><img src="https://img.shields.io/badge/Niezb%C4%99dnik_HA-strona-a78bfa?style=for-the-badge&logo=homeassistant&logoColor=white"></a>
 <a href="https://webdroonix.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"></a>
+<a href="https://discord.gg/45AjPntgNy"><img src="https://img.shields.io/badge/Discord-do%C5%82%C4%85cz-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 <a href="https://hacs.xyz"><img src="https://img.shields.io/badge/HACS-Custom-41BDF5?style=for-the-badge"></a>
 </p>
 
